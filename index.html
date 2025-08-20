@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Intelligent AI Solutions — Human‑like AI That Works For Your Business</title>
+  <meta name="description" content="Intelligent AI Solutions: human‑like chatbots, AI voice agents & smart management suite. Deploy fast, measure ROI, built for global scale." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0B0F17;
+      --bg-elev:#0f1421;
+      --txt:#E7ECF3;
+      --muted:#99A7BD;
+      --line:#1d2435;
+      --glass:rgba(255,255,255,0.04);
+      --acc-1:#4DA3FF; /* electric blue */
+      --acc-2:#00E5C2; /* teal */
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+      --radius:20px;
+      --maxw:1200px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% -10%, rgba(77,163,255,.12), transparent 50%),
+                  radial-gradient(1000px 700px at 110% 10%, rgba(0,229,194,.12), transparent 50%),
+                  var(--bg);
+      color:var(--txt);
+      line-height:1.6;
+    }
+    a{color:var(--txt); text-decoration:none}
+    .container{width:100%; max-width:var(--maxw); margin:0 auto; padding:0 20px}
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter:saturate(140%) blur(10px);
+      background:linear-gradient(180deg, rgba(11,15,23,.75), rgba(11,15,23,.35) 60%, transparent);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .logo{display:flex; align-items:center; gap:12px; font-weight:700; letter-spacing:.2px}
+    .logo-mark{
+      width:34px; height:34px; border-radius:12px;
+      background:linear-gradient(135deg, var(--acc-1), var(--acc-2));
+      position:relative; box-shadow:0 6px 24px rgba(77,163,255,.35), 0 8px 28px rgba(0,229,194,.25);
+    }
+    .logo-mark:after{
+      content:""; position:absolute; inset:6px; border-radius:9px; background:var(--bg);
+      box-shadow:inset 0 0 0 2px rgba(255,255,255,.08);
+    }
+    nav ul{display:flex; gap:20px; list-style:none; margin:0; padding:0}
+    nav a{color:var(--muted); font-weight:500}
+    nav a:hover{color:var(--txt)}
+    .btn{display:inline-flex; align-items:center; gap:10px; padding:12px 18px; border-radius:14px; font-weight:600; transition:transform .2s ease, box-shadow .2s ease, background .2s ease}
+    .btn-primary{
+      color:#071219;
+      background:linear-gradient(135deg, var(--acc-2), var(--acc-1));
+      box-shadow:0 10px 30px rgba(77,163,255,.35), 0 6px 20px rgba(0,229,194,.25);
+    }
+    .btn-primary:hover{transform:translateY(-1px)}
+    .btn-ghost{background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08)}
+
+    /* Hero */
+    .hero{padding:80px 0 40px}
+    .hero-grid{display:grid; grid-template-columns:1.2fr .8fr; gap:36px; align-items:center}
+    .eyebrow{display:inline-flex; align-items:center; gap:10px; color:var(--muted); font-weight:600; letter-spacing:.4px; text-transform:uppercase; font-size:12px}
+    .pulse{width:8px; height:8px; border-radius:50%; background:var(--acc-2); box-shadow:0 0 0 0 rgba(0,229,194,.6); animation:pulse 2s infinite}
+    @keyframes pulse{to{box-shadow:0 0 0 12px rgba(0,229,194,0)}}
+    .hero h1{font-family:Sora,Inter,sans-serif; font-size:clamp(36px, 6vw, 64px); line-height:1.05; margin:12px 0 16px}
+    .hero p{color:var(--muted); font-size:clamp(16px, 2vw, 18px)}
+    .cta-row{display:flex; gap:14px; margin-top:22px; flex-wrap:wrap}
+
+    .statbar{display:flex; gap:22px; margin-top:26px; color:var(--muted)}
+    .stat{display:flex; align-items:center; gap:10px}
+    .stat strong{color:var(--txt); font-size:18px}
+
+    .hero-card{
+      position:relative; border-radius:var(--radius); padding:22px; min-height:320px;
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border:1px solid rgba(255,255,255,.08); box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .orb{position:absolute; width:200px; height:200px; border-radius:50%; filter:blur(40px); opacity:.5}
+    .orb.blue{background:radial-gradient(circle at 30% 30%, rgba(77,163,255,.9), transparent 60%); top:-50px; right:-40px}
+    .orb.teal{background:radial-gradient(circle at 60% 60%, rgba(0,229,194,.9), transparent 60%); bottom:-60px; left:-40px}
+    .glow-line{position:absolute; inset:0; background:conic-gradient(from 180deg at 50% 50%, var(--acc-1), var(--acc-2), transparent 40%, transparent 60%, var(--acc-1)); opacity:.25; mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); padding:1px; border-radius:calc(var(--radius) + 1px)}
+    .hero-card-inner{position:relative; z-index:2; display:grid; gap:14px}
+    .mini{display:flex; align-items:center; gap:12px; color:var(--muted)}
+    .mini svg{opacity:.9}
+
+    /* Section */
+    section{padding:64px 0}
+    .section-title{font-family:Sora,Inter,sans-serif; font-size:28px; margin:0 0 14px}
+    .section-sub{color:var(--muted); margin:0 0 22px}
+
+    /* Cards */
+    .cards{display:grid; grid-template-columns:repeat(3, 1fr); gap:18px}
+    .card{
+      position:relative; border-radius:18px; padding:20px; background:var(--glass); border:1px solid rgba(255,255,255,.08);
+      transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+    .card:hover{transform:translateY(-4px); border-color:rgba(255,255,255,.18); box-shadow:0 12px 30px rgba(0,0,0,.35)}
+    .card h3{margin:8px 0 6px; font-size:18px}
+    .card p{color:var(--muted); margin:0}
+
+    /* Value list */
+    .values{display:grid; grid-template-columns:repeat(2, 1fr); gap:14px}
+    .value{display:flex; gap:12px; align-items:flex-start; background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.06); padding:14px; border-radius:14px}
+
+    /* CTA band */
+    .cta-band{
+      margin-top:16px; border-radius:22px; padding:26px; background:linear-gradient(135deg, rgba(0,229,194,.18), rgba(77,163,255,.18)); border:1px solid rgba(255,255,255,.15);
+      display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px
+    }
+
+    /* Footer */
+    footer{padding:36px 0 60px; color:var(--muted)}
+    .footgrid{display:grid; grid-template-columns:1.2fr .8fr; gap:18px; align-items:center}
+    .shield{display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border-radius:14px; border:1px solid rgba(255,255,255,.1); background:rgba(255,255,255,.03)}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .hero-grid{grid-template-columns:1fr}
+      .cards{grid-template-columns:1fr}
+      .values{grid-template-columns:1fr}
+      .footgrid{grid-template-columns:1fr}
+    }
+
+    /* Reveal */
+    .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease}
+    .reveal.show{opacity:1; transform:none}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a class="logo" href="#">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>Intelligent <span style="color:var(--acc-2)">AI</span> Solutions</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#value">Why Us</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#demo" class="btn btn-ghost">Talk to an Expert</a></li>
+          <li><a href="#demo" class="btn btn-primary">Get a Demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse"></span> Human‑like, Business‑ready</span>
+        <h1>Human‑like AI That Works For Your Business</h1>
+        <p>হিউম্যানলাইক চ্যাটবট, AI ভয়েস এজেন্ট ও স্মার্ট ম্যানেজমেন্ট সুইট—দ্রুত ডিপ্লয়, measurable ROI, গ্লোবাল স্কেলে।</p>
+        <div class="cta-row">
+          <a href="#demo" class="btn btn-primary">Get a Demo</a>
+          <a href="#services" class="btn btn-ghost">Explore Services</a>
+        </div>
+        <div class="statbar" aria-label="impact metrics">
+          <div class="stat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 13l4 4L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>30–50%</strong> support cost down</div>
+          <div class="stat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12h7l4-8 7 14H3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>2–3x</strong> faster response</div>
+          <div class="stat"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><path d="M12 7v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> SLA‑backed</div>
+        </div>
+      </div>
+      <div class="hero-card reveal" aria-hidden="true">
+        <span class="glow-line"></span>
+        <div class="orb blue"></div>
+        <div class="orb teal"></div>
+        <div class="hero-card-inner">
+          <div class="mini">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 15V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10" stroke="currentColor" stroke-width="2"/><rect x="3" y="15" width="18" height="6" rx="2" stroke="currentColor" stroke-width="2"/><path d="M7 19h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Omni‑channel: Web, WhatsApp, FB, Call Center</span>
+          </div>
+          <div class="mini">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l3 7h7l-5.5 4 2.5 7-7-4.5L5 20l2.5-7L2 9h7l3-7z" stroke="currentColor" stroke-width="2"/></svg>
+            <span>No‑code control: flows, FAQs, intents</span>
+          </div>
+          <div class="mini">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="14" rx="3" stroke="currentColor" stroke-width="2"/><path d="M7 8h10M7 12h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Analytics & audit log built‑in</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Services</h2>
+      <p class="section-sub">২৪/৭ সাপোর্ট, লিড কুয়ালিফাই, অর্ডার/টিকিট অটোমেশন—সবকিছু এক প্ল্যাটফর্মে।</p>
+      <div class="cards">
+        <article class="card reveal" aria-labelledby="s1">
+          <div style="display:flex;align-items:center;gap:10px">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="4" width="18" height="14" rx="3" stroke="url(#g1)" stroke-width="2"/><defs><linearGradient id="g1" x1="3" y1="4" x2="21" y2="18" gradientUnits="userSpaceOnUse"><stop stop-color="var(--acc-1)"/><stop offset="1" stop-color="var(--acc-2)"/></linearGradient></defs></svg>
+            <h3 id="s1">Intelligent Chatbots</h3>
+          </div>
+          <p>Human‑like conversations, context awareness, order & ticket automation.</p>
+        </article>
+        <article class="card reveal" aria-labelledby="s2">
+          <div style="display:flex;align-items:center;gap:10px">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 20V10a6 6 0 1 1 12 0v10" stroke="url(#g2)" stroke-width="2"/><path d="M12 14v6" stroke="url(#g2)" stroke-width="2"/><defs><linearGradient id="g2" x1="6" y1="4" x2="18" y2="20" gradientUnits="userSpaceOnUse"><stop stop-color="var(--acc-1)"/><stop offset="1" stop-color="var(--acc-2)"/></linearGradient></defs></svg>
+            <h3 id="s2">AI Voice Agents</h3>
+          </div>
+          <p>Inbound/Outbound calls, IVR automation, real‑time intent & handoff.</p>
+        </article>
+        <article class="card reveal" aria-labelledby="s3">
+          <div style="display:flex;align-items:center;gap:10px">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="7" height="7" rx="2" stroke="url(#g3)" stroke-width="2"/><rect x="14" y="3" width="7" height="7" rx="2" stroke="url(#g3)" stroke-width="2"/><rect x="3" y="14" width="7" height="7" rx="2" stroke="url(#g3)" stroke-width="2"/><rect x="14" y="14" width="7" height="7" rx="2" stroke="url(#g3)" stroke-width="2"/><defs><linearGradient id="g3" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse"><stop stop-color="var(--acc-1)"/><stop offset="1" stop-color="var(--acc-2)"/></linearGradient></defs></svg>
+            <h3 id="s3">Smart Management Suite</h3>
+          </div>
+          <p>Knowledge base, analytics, workflows, and seamless human‑handoff.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Props -->
+  <section id="value">
+    <div class="container">
+      <h2 class="section-title">Why teams choose us</h2>
+      <p class="section-sub">Global‑ready, measurable impact, এবং নো‑কোড কন্ট্রোল।</p>
+      <div class="values">
+        <div class="value reveal"><span class="logo-mark" style="width:24px;height:24px;border-radius:8px"></span><div><strong>Human‑like Conversations</strong><br><span style="color:var(--muted)">প্রাকৃতিক ভাষা, প্রসঙ্গ ধরে উত্তর।</span></div></div>
+        <div class="value reveal"><span class="logo-mark" style="width:24px;height:24px;border-radius:8px"></span><div><strong>Omni‑channel</strong><br><span style="color:var(--muted)">Web, WhatsApp, FB, Call Center—এক প্ল্যাটফর্ম।</span></div></div>
+        <div class="value reveal"><span class="logo-mark" style="width:24px;height:24px;border-radius:8px"></span><div><strong>No‑Code Control</strong><br><span style="color:var(--muted)">ফ্লো/FAQ/ইন্টেন্ট আপনি নিজে এডিট করুন।</span></div></div>
+        <div class="value reveal"><span class="logo-mark" style="width:24px;height:24px;border-radius:8px"></span><div><strong>Secure & Compliant</strong><br><span style="color:var(--muted)">Encryption, roles, audit log।</span></div></div>
+      </div>
+      <div class="cta-band reveal">
+        <div>
+          <strong style="font-size:18px">Start your free pilot</strong><br>
+          <span style="color:var(--muted)">Deploy in days. Measure ROI in weeks.</span>
+        </div>
+        <a href="#demo" class="btn btn-primary">Start Free Pilot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security / Trust -->
+  <section id="security">
+    <div class="container">
+      <h2 class="section-title">Security & Trust</h2>
+      <p class="section-sub">Your data stays yours — encryption‑at‑rest & in‑transit, GDPR‑friendly processes.</p>
+      <div class="footgrid">
+        <div class="shield reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3l7 4v6c0 4.418-3.582 8-8 8s-8-3.582-8-8V7l9-4z" stroke="currentColor" stroke-width="2"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>Encryption, RBAC, audit logs, SLA‑backed support</span>
+        </div>
+        <form id="demo" class="reveal" method="POST" action="https://formspree.io/f/your-id-here">
+          <fieldset style="border:none; padding:0; margin:0">
+            <legend style="position:absolute; left:-9999px">Request a demo</legend>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px">
+              <input name="name" placeholder="Your name" required style="padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--txt)">
+              <input type="email" name="email" placeholder="Work email" required style="padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--txt)">
+              <input name="company" placeholder="Company" style="padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--txt)">
+              <select name="interest" style="padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--txt)">
+                <option value="Chatbots">Intelligent Chatbots</option>
+                <option value="Voice">AI Voice Agents</option>
+                <option value="Suite">Smart Management Suite</option>
+              </select>
+            </div>
+            <textarea name="message" rows="4" placeholder="What problem do you want to solve?" style="margin-top:12px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);color:var(--txt);width:100%"></textarea>
+            <div style="display:flex; gap:12px; align-items:center; margin-top:12px">
+              <button class="btn btn-primary" type="submit">Request Demo</button>
+              <span style="color:var(--muted); font-size:14px">We reply within 24 hours.</span>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap">
+        <div class="logo"><span class="logo-mark" aria-hidden="true"></span><span>Intelligent <span style="color:var(--acc-2)">AI</span> Solutions</span></div>
+        <div>© <span id="y"></span> Intelligent AI Solutions. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Smooth reveal on scroll
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } })
+    },{threshold:.18});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+    // Optional: if hosted on Netlify, enable Netlify Forms by adding data-netlify attribute dynamically
+    const form = document.getElementById('demo');
+    if(form){ form.setAttribute('data-netlify', 'true'); }
+  </script>
+</body>
+</html>
